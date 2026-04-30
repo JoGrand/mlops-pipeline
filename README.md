@@ -16,39 +16,6 @@
 > jusqu'au monitoring en production — entièrement automatisé.
 
 <br/>
-Simulation → Entraînement → Évaluation → Serving → Monitoring → Dashboard
-</div>
-
----
-
-## 🎯 À propos du projet
-
-**MLOps Pipeline** implémente un cycle de vie ML complet pour la **détection d'anomalies sur des données de marché simulées**.  
-
-Le modèle **Isolation Forest** analyse en continu les flux de trading pour identifier les comportements suspects : pics de volume, mouvements de prix anormaux, volatilité excessive.
-
-### 🧠 Pourquoi Isolation Forest ?
-
-Voici ton README complet et sexy :
-
-<div align="center">
-
-# 🤖 MLOps Pipeline
-### Détection d'anomalies sur données de trading avec Isolation Forest
-
-![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.x-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.x-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2.x-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-00C853?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
-
-<br/>
-
-> **Pipeline MLOps end-to-end** : de la simulation de données de trading  
-> jusqu'au monitoring en production — entièrement automatisé.
-
-<br/>
 
 Simulation → Entraînement → Évaluation → Serving → Monitoring → Dashboard
 
