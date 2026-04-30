@@ -82,15 +82,15 @@ pip install -r requirements.txt
 
 ### 3️⃣ Lancer le pipeline complet
 
-# Étape par étape
-python pipeline/01_generate_data.py
-python pipeline/02_train_model.py
-python pipeline/03_evaluate_model.py
-python pipeline/04_serve_model.py
-python pipeline/05_monitor_model.py
+Étape par étape
+    python pipeline/01_generate_data.py
+    python pipeline/02_train_model.py
+    python pipeline/03_evaluate_model.py
+    python pipeline/04_serve_model.py
+    python pipeline/05_monitor_model.py
 
-# Puis le dashboard
-streamlit run dashboard.py
+Puis le dashboard
+    streamlit run dashboard.py
 
 🔄 Pipeline détaillé
 ```text
@@ -98,33 +98,33 @@ streamlit run dashboard.py
 │                        MLOPS PIPELINE                            │
 │                                                                  │
 │  ┌─────────────┐                                                 │
-│  │  01 · DATA  │  Simulation OHLCV, volumes, spreads,           │
+│  │  01 · DATA  │  Simulation OHLCV, volumes, spreads,            │
 │  │  GENERATION │  events aléatoires, injection d'anomalies       │
 │  └──────┬──────┘                                                 │
 │         │  trading_data.csv                                      │
 │         ▼                                                        │
 │  ┌─────────────┐                                                 │
-│  │  02 · TRAIN │  Isolation Forest · contamination=0.05         │
+│  │  02 · TRAIN │  Isolation Forest · contamination=0.05          │
 │  │   MODEL     │  Features: prix, volume, volatilité, rendement  │
 │  └──────┬──────┘                                                 │
 │         │  isolation_forest.pkl                                  │
 │         ▼                                                        │
 │  ┌─────────────┐                                                 │
-│  │  03 · EVAL  │  Anomaly scores · Precision / Recall           │
-│  │   MODEL     │  ──────────────────────────────────────────    │
-│  └──────┬──────┘       📊 evaluation_chart.png                  │
+│  │  03 · EVAL  │  Anomaly scores · Precision / Recall            │
+│  │   MODEL     │  ──────────────────────────────────────────     │
+│  └──────┬──────┘       📊 evaluation_chart.png                   │
 │         │                                                        │
 │         ▼                                                        │
 │  ┌─────────────┐                                                 │
-│  │  04 · SERVE │  Chargement du modèle · Prédictions            │
+│  │  04 · SERVE │  Chargement du modèle · Prédictions             │
 │  │   MODEL     │  Scoring en temps réel sur nouveaux points      │
 │  └──────┬──────┘                                                 │
 │         │                                                        │
 │         ▼                                                        │
 │  ┌─────────────┐                                                 │
-│  │  05 · MONI  │  Drift détection · Alertes · Logs              │
-│  │   TORING    │  ──────────────────────────────────────────    │
-│  └──────┬──────┘       📉 monitoring_chart.png                  │
+│  │  05 · MONI  │  Drift détection · Alertes · Logs               │
+│  │   TORING    │  ──────────────────────────────────────────     │
+│  └──────┬──────┘       📉 monitoring_chart.png                   │
 │         │                                                        │
 │         ▼                                                        │
 │  ┌─────────────┐                                                 │
@@ -156,7 +156,7 @@ Indicateur 	Signification
 🖥️ Dashboard Streamlit
 
 Le dashboard centralise tout le pipeline en une interface visuelle :
-
+```text
 ┌─────────────────────────────────────────────┐
 │  📊 MLOps Dashboard                          │
 │  ─────────────────────────────────────────  │
@@ -177,9 +177,10 @@ Le dashboard centralise tout le pipeline en une interface visuelle :
 │  2024-01-07 │ -0.61 │ Prix    │ 🟡 MOYENNE │
 │                                             │
 └─────────────────────────────────────────────┘
+```
 
 streamlit run dashboard.py
-# → http://localhost:8501
+🔄  http://localhost:8501
 
 🧪 Données simulées
 
