@@ -82,14 +82,14 @@ pip install -r requirements.txt
 
 ### 3️⃣ Lancer le pipeline complet
 
-Étape par étape
-    python pipeline/01_generate_data.py
-    python pipeline/02_train_model.py
-    python pipeline/03_evaluate_model.py
-    python pipeline/04_serve_model.py
-    python pipeline/05_monitor_model.py
+Étape par étape  
+    python pipeline/01_generate_data.py  
+    python pipeline/02_train_model.py  
+    python pipeline/03_evaluate_model.py  
+    python pipeline/04_serve_model.py  
+    python pipeline/05_monitor_model.py  
 
-Puis le dashboard
+Puis le dashboard  
     streamlit run dashboard.py
 
 🔄 Pipeline détaillé
@@ -139,22 +139,22 @@ Puis le dashboard
     Résultats obtenus sur les données de trading simulées
 
 <img src="reports/evaluation_chart.png" alt="Evaluation Chart" />
-Métrique 	Description
-🔴 Points rouges 	Anomalies détectées par le modèle
-🟢 Points verts 	Observations normales
-📉 Anomaly Score 	Score entre -1 (anomalie) et 1 (normal)
-🎯 Contamination 	5% des points considérés comme anormaux
-🔍 Monitoring en production
-
+Métrique 	Description  
+🔴 Points rouges 	Anomalies détectées par le modèle  
+🟢 Points verts 	Observations normales  
+📉 Anomaly Score 	Score entre -1 (anomalie) et 1 (normal)  
+🎯 Contamination 	5% des points considérés comme anormaux  
+🔍 Monitoring en production  
+  
     Surveillance continue du comportement du modèle après déploiement
-
+  
 <img src="reports/monitoring_chart.png" alt="Monitoring Chart" />
-Indicateur 	Signification
-📈 Drift score 	Dérive des données d'entrée dans le temps
-🚨 Alert threshold 	Seuil de déclenchement d'une alerte
-🔁 Retrain trigger 	Signal automatique de ré-entraînement
-🖥️ Dashboard Streamlit
-
+Indicateur 	Signification  
+📈 Drift score 	Dérive des données d'entrée dans le temps  
+🚨 Alert threshold 	Seuil de déclenchement d'une alerte  
+🔁 Retrain trigger 	Signal automatique de ré-entraînement  
+🖥️ Dashboard Streamlit  
+  
 Le dashboard centralise tout le pipeline en une interface visuelle :
 ```text
 ┌─────────────────────────────────────────────┐
@@ -179,7 +179,7 @@ Le dashboard centralise tout le pipeline en une interface visuelle :
 └─────────────────────────────────────────────┘
 ```
 
-🔄  http://localhost:8501
+🔄  http://localhost:8501  
     streamlit run dashboard.py
 
 🧪 Données simulées
@@ -196,20 +196,20 @@ Features générées :
 
 📦 Requirements
 
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-matplotlib>=3.7
-streamlit>=1.28
-joblib>=1.3
-scipy>=1.11
+pandas>=2.0  
+numpy>=1.24  
+scikit-learn>=1.3  
+matplotlib>=3.7  
+streamlit>=1.28  
+joblib>=1.3  
+scipy>=1.11  
 
 🚨 Niveaux d'alerte
-Anomaly Score 	Niveau 	Action
-> -0.2 	✅ Normal 	Aucune action
--0.2 à -0.5 	⚠️ Suspect 	Surveillance renforcée
--0.5 à -0.8 	🟠 Anormal 	Investigation requise
-< -0.8 	🔴 Critique 	Alerte immédiate
+Anomaly Score 	Niveau 	Action  
+> -0.2 	✅ Normal 	Aucune action  
+-0.2 à -0.5 	⚠️ Suspect 	Surveillance renforcée  
+-0.5 à -0.8 	🟠 Anormal 	Investigation requise  
+< -0.8 	🔴 Critique 	Alerte immédiate  
 🤝 Contribution
 
     Fork le projet
