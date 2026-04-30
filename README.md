@@ -138,7 +138,8 @@ Puis le dashboard
 
     Résultats obtenus sur les données de trading simulées
 
-<img src="reports/evaluation_chart.png" alt="Evaluation Chart" />
+<img src="reports/evaluation_chart.png" alt="Evaluation Chart" />  
+
 Métrique 	Description  
 🔴 Points rouges 	Anomalies détectées par le modèle  
 🟢 Points verts 	Observations normales  
@@ -149,6 +150,7 @@ Métrique 	Description
     Surveillance continue du comportement du modèle après déploiement
   
 <img src="reports/monitoring_chart.png" alt="Monitoring Chart" />
+
 Indicateur 	Signification  
 📈 Drift score 	Dérive des données d'entrée dans le temps  
 🚨 Alert threshold 	Seuil de déclenchement d'une alerte  
@@ -179,7 +181,8 @@ Le dashboard centralise tout le pipeline en une interface visuelle :
 └─────────────────────────────────────────────┘
 ```
 
-🔄  http://localhost:8501  
+🔄  http://localhost:8501
+
     streamlit run dashboard.py
 
 🧪 Données simulées
@@ -210,6 +213,8 @@ Anomaly Score 	Niveau 	Action
 -0.2 à -0.5 	⚠️ Suspect 	Surveillance renforcée  
 -0.5 à -0.8 	🟠 Anormal 	Investigation requise  
 < -0.8 	🔴 Critique 	Alerte immédiate  
+
+
 🤝 Contribution
 
     Fork le projet
