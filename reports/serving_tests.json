@@ -1,0 +1,26 @@
+[
+  {
+    "nom": "Jour normal",
+    "est_anomalie": false,
+    "score": 0.1383,
+    "niveau": "Normal"
+  },
+  {
+    "nom": "Volume anormal (x4)",
+    "est_anomalie": true,
+    "score": -0.0909,
+    "niveau": "Warning"
+  },
+  {
+    "nom": "Plusieurs features anormales",
+    "est_anomalie": true,
+    "score": -0.3347,
+    "niveau": "Critical"
+  },
+  {
+    "nom": "Spread suspect",
+    "est_anomalie": true,
+    "score": -0.0707,
+    "niveau": "Warning"
+  }
+]

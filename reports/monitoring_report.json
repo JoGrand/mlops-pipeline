@@ -1,0 +1,119 @@
+{
+  "taux_anomalies_train": 6.4,
+  "taux_anomalies_prod": 5.6,
+  "delta": -0.8,
+  "alerte": false,
+  "nb_features_en_drift": 0,
+  "nb_features_total": 5,
+  "data_drift": {
+    "volume": {
+      "ks_statistic": 0.044,
+      "p_value": 0.9694,
+      "drift_detecte": false
+    },
+    "volatilite": {
+      "ks_statistic": 0.088,
+      "p_value": 0.2881,
+      "drift_detecte": false
+    },
+    "spread": {
+      "ks_statistic": 0.044,
+      "p_value": 0.9694,
+      "drift_detecte": false
+    },
+    "position_nette": {
+      "ks_statistic": 0.064,
+      "p_value": 0.6863,
+      "drift_detecte": false
+    },
+    "nb_trades": {
+      "ks_statistic": 0.068,
+      "p_value": 0.6109,
+      "drift_detecte": false
+    }
+  },
+  "stats_train": {
+    "volume": {
+      "mean": 106.6824,
+      "std": 45.7357,
+      "min": 60.7038,
+      "max": 484.8268,
+      "median": 101.1283
+    },
+    "volatilite": {
+      "mean": 1.5263,
+      "std": 0.6842,
+      "min": 0.1516,
+      "max": 6.2297,
+      "median": 1.4858
+    },
+    "spread": {
+      "mean": 5.3196,
+      "std": 2.5152,
+      "min": 0.6556,
+      "max": 35.2097,
+      "median": 5.1691
+    },
+    "position_nette": {
+      "mean": 0.3577,
+      "std": 3.681,
+      "min": -9.8919,
+      "max": 22.6845,
+      "median": 0.0675
+    },
+    "nb_trades": {
+      "mean": 210.2458,
+      "std": 82.503,
+      "min": 109.0,
+      "max": 849.5261,
+      "median": 199.5
+    }
+  },
+  "stats_prod": {
+    "volume": {
+      "mean": 106.6244,
+      "std": 48.5379,
+      "min": 51.381,
+      "max": 517.3122,
+      "median": 100.1712
+    },
+    "volatilite": {
+      "mean": 1.6324,
+      "std": 0.8461,
+      "min": 0.2881,
+      "max": 9.7447,
+      "median": 1.5783
+    },
+    "spread": {
+      "mean": 5.6094,
+      "std": 3.154,
+      "min": 1.1134,
+      "max": 28.0539,
+      "median": 5.2475
+    },
+    "position_nette": {
+      "mean": 0.0803,
+      "std": 3.7671,
+      "min": -8.8212,
+      "max": 36.2642,
+      "median": -0.0677
+    },
+    "nb_trades": {
+      "mean": 207.4979,
+      "std": 74.5459,
+      "min": 121.0,
+      "max": 887.2656,
+      "median": 200.5
+    }
+  },
+  "periode_train": {
+    "debut": "2022-01-03",
+    "fin": "2022-12-16",
+    "nb_lignes": 250
+  },
+  "periode_prod": {
+    "debut": "2022-12-19",
+    "fin": "2023-12-01",
+    "nb_lignes": 250
+  }
+}

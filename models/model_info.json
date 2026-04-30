@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "date_entrainement": "2026-04-30T16:11:41.147466",
+  "algorithme": "IsolationForest",
+  "features": [
+    "volume",
+    "volatilite",
+    "spread",
+    "position_nette",
+    "nb_trades"
+  ],
+  "n_train": 400,
+  "n_test": 100,
+  "contamination": 0.06,
+  "n_estimators": 100,
+  "model_path": "models/isolation_forest_v1.pkl"
+}

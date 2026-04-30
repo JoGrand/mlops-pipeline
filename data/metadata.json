@@ -1,0 +1,13 @@
+{
+  "date_generation": "2026-04-30T16:11:36.605520",
+  "n_jours": 500,
+  "n_anomalies": 30,
+  "features": [
+    "volume",
+    "volatilite",
+    "spread",
+    "position_nette",
+    "nb_trades"
+  ],
+  "taux_anomalies": 6.0
+}
