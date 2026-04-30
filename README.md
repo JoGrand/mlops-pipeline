@@ -32,10 +32,10 @@ Le modèle **Isolation Forest** analyse en continu les flux de trading pour iden
 
 ### 🧠 Pourquoi Isolation Forest ?
 
-✅ Aucun label nécessaire       → Apprentissage non supervisé
-✅ Efficace sur données rares   → Les anomalies sont par définition rares
-✅ Rapide à entraîner           → Idéal pour des données temps réel
-✅ Interprétable                → Anomaly score entre -1 et 1
+✅ Aucun label nécessaire       → Apprentissage non supervisé  
+✅ Efficace sur données rares   → Les anomalies sont par définition rares  
+✅ Rapide à entraîner           → Idéal pour des données temps réel  
+✅ Interprétable                → Anomaly score entre -1 et 1  
 
 
 ---
@@ -179,19 +179,20 @@ Le dashboard centralise tout le pipeline en une interface visuelle :
 └─────────────────────────────────────────────┘
 ```
 
-streamlit run dashboard.py
 🔄  http://localhost:8501
+    streamlit run dashboard.py
 
 🧪 Données simulées
 
 Le script 01_generate_data.py génère des données réalistes de trading :
-
+```text
 Features générées :
 ├── 💰 Prix OHLCV         → Open, High, Low, Close, Volume
 ├── 📊 Rendements          → Daily returns, log-returns
 ├── 📉 Volatilité          → Rolling std sur N jours
 ├── 📈 Momentum            → RSI, moving averages
 └── 🚨 Anomalies injectées → Pics, crashes, volume spikes
+```
 
 📦 Requirements
 
