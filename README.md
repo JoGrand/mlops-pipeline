@@ -41,7 +41,7 @@ Le modèle **Isolation Forest** analyse en continu les flux de trading pour iden
 ---
 
 ## 📁 Structure du projet
-
+```text
 mlops-pipeline/
 │
 ├── 📂 pipeline/
@@ -64,7 +64,7 @@ mlops-pipeline/
 ├── dashboard.py                # 🖥️ Dashboard Streamlit
 ├── requirements.txt
 └── README.md
-
+```
 
 ---
 
@@ -75,12 +75,12 @@ mlops-pipeline/
 ```bash
 git clone https://github.com/JoGrand/mlops-pipeline.git
 cd mlops-pipeline
-
-2️⃣ Installer les dépendances
+```
+### 2️⃣ Installer les dépendances
 
 pip install -r requirements.txt
 
-3️⃣ Lancer le pipeline complet
+### 3️⃣ Lancer le pipeline complet
 
 # Étape par étape
 python pipeline/01_generate_data.py
@@ -93,7 +93,7 @@ python pipeline/05_monitor_model.py
 streamlit run dashboard.py
 
 🔄 Pipeline détaillé
-
+```text
 ┌──────────────────────────────────────────────────────────────────┐
 │                        MLOPS PIPELINE                            │
 │                                                                  │
@@ -132,6 +132,7 @@ streamlit run dashboard.py
 │  │  Streamlit  │  → http://localhost:8501                        │
 │  └─────────────┘                                                 │
 └──────────────────────────────────────────────────────────────────┘
+```
 
 📊 Évaluation du modèle
 
